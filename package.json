@@ -1,0 +1,1 @@
+{"description":"Conservative volatility-scaled long/short crypto perp trend bot for predicted-perps-week-01","engines":{"node":">=22"},"name":"merapi-perp-trend","private":true,"scripts":{"bot":"node node/bot.mjs","check":"node --check node/bot.mjs"},"type":"module","version":"1.0.0"}
